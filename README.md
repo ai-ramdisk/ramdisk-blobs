@@ -1,1 +1,1 @@
-# bmt-ramdisk-blobs
+# ramdisk-blobs
